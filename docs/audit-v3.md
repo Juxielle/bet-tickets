@@ -1,0 +1,11 @@
+# Audit avant V3
+
+analyze calcule l’inverse des cotes, la normalisation 1X2, les unions double chance, la concentration et l’entropie. scoreScenarios ajoute un score heuristique par marché. Le diagnostic capture les cotes, la provenance et les issues séparément. La calibration compare trois modèles hors échantillon. Les données disponibles ne soutiennent aucune correction des probabilités de marché.
+
+Le constructeur generate et beamPortfolio proposent des tickets sous contraintes. optimize évalue ensuite des séries avec objective, et peut échanger des sélections. Les méthodes historiques conservent leurs préférences. Le contrôle final validateTicket vérifie la taille, l’unicité par match, les plafonds de marché, de cote, d’exposition et de chevauchement. Le budget des mises est vérifié pour la série.
+
+Le Beam maintient cinq familles, mais sa largeur automatique dépend essentiellement du niveau et du nombre de tickets. Les groupes hiérarchiques stratifient les états aux frontières, sans mouvement de recombinaison de blocs au niveau du portefeuille. Les règles de pivots privilégient les favoris simples et n’évaluent pas leur coût commun de défaillance. Le score global utilise le Jaccard et le nombre de scénarios répétés, deux signaux corrélés qui ne mesurent pas la co-défaillance. Plusieurs chemins recalculent les mêmes diagnostics de match et la confiance du marché peut être confondue avec la probabilité de la sélection.
+
+Monte-Carlo tire une issue commune par rencontre et compile les masques de marché. Il restitue les distributions pour le portefeuille, avec des intervalles, mais pas encore les seuils de bonnes sélections pour chacun des tickets.
+
+Les pondérations historiques, bonus de stratégie, seuils de risque et budgets sont des choix de conception. Les reliabilités de catégories ou les paramètres de sélection ne devraient être appris que sur des données antérieures et validés hors échantillon. Les quatre dates ne permettent pas une telle adoption. La V3 ajoutera des scores descriptifs paramétrables, des pivots de couverture et un objectif mesurable sans changer la distribution de marché. Le benchmark conservera le chemin V2 et comparera les mêmes cohortes avant de joindre les scores observés.

@@ -1,0 +1,1602 @@
+{
+  "archive-2425-E0-2024-09-14-Southampton": {
+    "odds": {
+      "1X": 2.13,
+      "X2": 1.21,
+      "12": 1.3
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/southampton-manchester-united-premier-league-england-835821",
+    "publishedAt": "2024-09-14T08:00"
+  },
+  "archive-2425-E0-2024-09-14-Brighton": {
+    "odds": {
+      "1X": 1.13,
+      "X2": 2.84,
+      "12": 1.2
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/brighton-ipswich-premier-league-england-835822",
+    "publishedAt": "2024-09-14T12:05"
+  },
+  "archive-2425-E0-2024-09-14-Crystal-Palace": {
+    "odds": {
+      "1X": 1.18,
+      "X2": 2.34,
+      "12": 1.26
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/crystal-palace-leicester-premier-league-england-835823",
+    "publishedAt": "2024-09-14T12:05"
+  },
+  "archive-2425-E0-2024-09-14-Fulham": {
+    "odds": {
+      "1X": 1.41,
+      "X2": 1.62,
+      "12": 1.36
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/fulham-west-ham-premier-league-england-835824",
+    "publishedAt": "2024-09-14T12:05"
+  },
+  "archive-2425-E0-2024-09-14-Liverpool": {
+    "odds": {
+      "1X": 1.05,
+      "X2": 4.32,
+      "12": 1.13
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/liverpool-nottingham-premier-league-england-835825",
+    "publishedAt": "2024-09-14T12:05"
+  },
+  "archive-2425-E0-2024-09-14-Man-City": {
+    "odds": {
+      "1X": 1.04,
+      "X2": 4.8,
+      "12": 1.11
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/manchester-city-brentford-premier-league-england-835826",
+    "publishedAt": "2024-09-14T12:05"
+  },
+  "archive-2425-E0-2024-09-14-Aston-Villa": {
+    "odds": {
+      "1X": 1.18,
+      "X2": 2.34,
+      "12": 1.26
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/aston-villa-everton-premier-league-england-835827",
+    "publishedAt": "2024-09-14T16:03"
+  },
+  "archive-2425-E0-2024-09-14-Bournemouth": {
+    "odds": {
+      "1X": 1.86,
+      "X2": 1.36,
+      "12": 1.26
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/bournemouth-chelsea-premier-league-england-835828",
+    "publishedAt": "2024-09-14T16:03"
+  },
+  "archive-2425-E0-2024-09-21-West-Ham": {
+    "odds": {
+      "1X": 1.89,
+      "X2": 1.32,
+      "12": 1.28
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/west-ham-chelsea-premier-league-england-837189",
+    "publishedAt": "2024-09-21T08:02"
+  },
+  "archive-2425-E0-2024-09-21-Aston-Villa": {
+    "odds": {
+      "1X": 1.16,
+      "X2": 2.58,
+      "12": 1.23
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/aston-villa-wolverhampton-premier-league-england-837190",
+    "publishedAt": "2024-09-21T12:01"
+  },
+  "archive-2425-E0-2024-09-21-Fulham": {
+    "odds": {
+      "1X": 1.58,
+      "X2": 1.45,
+      "12": 1.34
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/fulham-newcastle-premier-league-england-837191",
+    "publishedAt": "2024-09-21T12:01"
+  },
+  "archive-2425-E0-2024-09-21-Leicester": {
+    "odds": {
+      "1X": 1.42,
+      "X2": 1.6,
+      "12": 1.36
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/leicester-everton-premier-league-england-837192",
+    "publishedAt": "2024-09-21T12:01"
+  },
+  "archive-2425-E0-2024-09-21-Liverpool": {
+    "odds": {
+      "1X": 1.07,
+      "X2": 3.76,
+      "12": 1.14
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/liverpool-bournemouth-premier-league-england-837193",
+    "publishedAt": "2024-09-21T12:01"
+  },
+  "archive-2425-E0-2024-09-21-Southampton": {
+    "odds": {
+      "1X": 1.36,
+      "X2": 1.71,
+      "12": 1.34
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/southampton-ipswich-premier-league-england-837194",
+    "publishedAt": "2024-09-21T12:01"
+  },
+  "archive-2425-E0-2024-09-21-Tottenham": {
+    "odds": {
+      "1X": 1.17,
+      "X2": 2.6,
+      "12": 1.21
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/tottenham-brentford-premier-league-england-837195",
+    "publishedAt": "2024-09-21T12:01"
+  },
+  "archive-2425-E0-2024-09-21-Crystal-Palace": {
+    "odds": {
+      "1X": 1.67,
+      "X2": 1.42,
+      "12": 1.3
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/crystal-palace-manchester-united-premier-league-england-837196",
+    "publishedAt": "2024-09-21T16:06"
+  },
+  "archive-2425-E0-2024-09-28-Newcastle": {
+    "odds": {
+      "1X": 2.42,
+      "X2": 1.19,
+      "12": 1.23
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/newcastle-manchester-city-premier-league-england-838672",
+    "publishedAt": "2024-09-28T08:03"
+  },
+  "archive-2425-E0-2024-09-28-Arsenal": {
+    "odds": {
+      "1X": 1.04,
+      "X2": 4.42,
+      "12": 1.13
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/arsenal-leicester-premier-league-england-838673",
+    "publishedAt": "2024-09-28T12:01"
+  },
+  "archive-2425-E0-2024-09-28-Brentford": {
+    "odds": {
+      "1X": 1.4,
+      "X2": 1.72,
+      "12": 1.3
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/brentford-west-ham-premier-league-england-838674",
+    "publishedAt": "2024-09-28T12:01"
+  },
+  "archive-2425-E0-2024-09-28-Chelsea": {
+    "odds": {
+      "1X": 1.25,
+      "X2": 2.13,
+      "12": 1.25
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/chelsea-brighton-premier-league-england-838675",
+    "publishedAt": "2024-09-28T12:01"
+  },
+  "archive-2425-E0-2024-09-28-Everton": {
+    "odds": {
+      "1X": 1.52,
+      "X2": 1.52,
+      "12": 1.33
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/everton-crystal-palace-premier-league-england-838676",
+    "publishedAt": "2024-09-28T12:01"
+  },
+  "archive-2425-E0-2024-09-28-Nott-m-Forest": {
+    "odds": {
+      "1X": 1.4,
+      "X2": 1.65,
+      "12": 1.34
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/nottingham-fulham-premier-league-england-838677",
+    "publishedAt": "2024-09-28T12:01"
+  },
+  "archive-2425-E0-2024-09-28-Wolves": {
+    "odds": {
+      "1X": 3.54,
+      "X2": 1.08,
+      "12": 1.16
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/wolverhampton-liverpool-premier-league-england-838678",
+    "publishedAt": "2024-09-28T16:00"
+  },
+  "archive-2425-E0-2024-10-05-Crystal-Palace": {
+    "odds": {
+      "1X": 2.57,
+      "X2": 1.15,
+      "12": 1.23
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/crystal-palace-liverpool-premier-league-england-840058",
+    "publishedAt": "2024-10-05T08:03"
+  },
+  "archive-2425-E0-2024-10-05-Arsenal": {
+    "odds": {
+      "1X": 1.03,
+      "X2": 5.15,
+      "12": 1.1
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/arsenal-southampton-premier-league-england-840059",
+    "publishedAt": "2024-10-05T12:01"
+  },
+  "archive-2425-E0-2024-10-05-Brentford": {
+    "odds": {
+      "1X": 1.34,
+      "X2": 1.8,
+      "12": 1.31
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/brentford-wolverhampton-premier-league-england-840060",
+    "publishedAt": "2024-10-05T12:01"
+  },
+  "archive-2425-E0-2024-10-05-Leicester": {
+    "odds": {
+      "1X": 1.83,
+      "X2": 1.34,
+      "12": 1.29
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/leicester-bournemouth-premier-league-england-840061",
+    "publishedAt": "2024-10-05T12:01"
+  },
+  "archive-2425-E0-2024-10-05-Man-City": {
+    "odds": {
+      "1X": 1.06,
+      "X2": 3.86,
+      "12": 1.15
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/manchester-city-fulham-premier-league-england-840062",
+    "publishedAt": "2024-10-05T12:01"
+  },
+  "archive-2425-E0-2024-10-05-West-Ham": {
+    "odds": {
+      "1X": 1.27,
+      "X2": 2.0,
+      "12": 1.28
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/west-ham-ipswich-premier-league-england-840063",
+    "publishedAt": "2024-10-05T12:01"
+  },
+  "archive-2425-E0-2024-10-05-Everton": {
+    "odds": {
+      "1X": 1.78,
+      "X2": 1.36,
+      "12": 1.29
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/everton-newcastle-premier-league-england-840064",
+    "publishedAt": "2024-10-05T16:06"
+  },
+  "archive-2425-E1-2024-09-14-Leeds": {
+    "odds": {
+      "1X": 1.19,
+      "X2": 2.12,
+      "12": 1.26
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/leeds-burnley-championship-england-835850",
+    "publishedAt": "2024-09-14T08:00"
+  },
+  "archive-2425-E1-2024-09-14-Millwall": {
+    "odds": {
+      "1X": 1.47,
+      "X2": 1.5,
+      "12": 1.33
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/millwall-luton-championship-england-835851",
+    "publishedAt": "2024-09-14T08:00"
+  },
+  "archive-2425-E1-2024-09-14-Oxford": {
+    "odds": {
+      "1X": 1.65,
+      "X2": 1.36,
+      "12": 1.31
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/oxford-united-stoke-championship-england-835852",
+    "publishedAt": "2024-09-14T08:00"
+  },
+  "archive-2425-E1-2024-09-14-Blackburn": {
+    "odds": {
+      "1X": 1.32,
+      "X2": 1.74,
+      "12": 1.3
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/blackburn-bristol-city-championship-england-835853",
+    "publishedAt": "2024-09-14T12:05"
+  },
+  "archive-2425-E1-2024-09-14-Derby": {
+    "odds": {
+      "1X": 1.4,
+      "X2": 1.57,
+      "12": 1.33
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/derby-county-cardiff-championship-england-835854",
+    "publishedAt": "2024-09-14T12:05"
+  },
+  "archive-2425-E1-2024-09-14-Middlesbrough": {
+    "odds": {
+      "1X": 1.1,
+      "X2": 2.79,
+      "12": 1.2
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/middlesbrough-preston-championship-england-835855",
+    "publishedAt": "2024-09-14T12:05"
+  },
+  "archive-2425-E1-2024-09-14-Plymouth": {
+    "odds": {
+      "1X": 2.0,
+      "X2": 1.23,
+      "12": 1.26
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/plymouth-sunderland-championship-england-835856",
+    "publishedAt": "2024-09-14T12:05"
+  },
+  "archive-2425-E1-2024-09-14-Sheffield-Weds": {
+    "odds": {
+      "1X": 1.36,
+      "X2": 1.63,
+      "12": 1.32
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/sheffield-wednesday-queens-park-rangers-championship-england-835857",
+    "publishedAt": "2024-09-14T12:05"
+  },
+  "archive-2425-E1-2024-09-14-Swansea": {
+    "odds": {
+      "1X": 1.4,
+      "X2": 1.6,
+      "12": 1.31
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/swansea-norwich-championship-england-835858",
+    "publishedAt": "2024-09-14T12:05"
+  },
+  "archive-2425-E1-2024-09-14-Watford": {
+    "odds": {
+      "1X": 1.47,
+      "X2": 1.51,
+      "12": 1.32
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/watford-coventry-championship-england-835859",
+    "publishedAt": "2024-09-14T12:05"
+  },
+  "archive-2425-E1-2024-09-21-Norwich": {
+    "odds": {
+      "1X": 1.34,
+      "X2": 1.74,
+      "12": 1.28
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/norwich-watford-championship-england-837216",
+    "publishedAt": "2024-09-21T08:02"
+  },
+  "archive-2425-E1-2024-09-21-QPR": {
+    "odds": {
+      "1X": 1.38,
+      "X2": 1.58,
+      "12": 1.34
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/queens-park-rangers-millwall-championship-england-837217",
+    "publishedAt": "2024-09-21T08:02"
+  },
+  "archive-2425-E1-2024-09-21-Sunderland": {
+    "odds": {
+      "1X": 1.47,
+      "X2": 1.52,
+      "12": 1.31
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/sunderland-middlesbrough-championship-england-837218",
+    "publishedAt": "2024-09-21T08:02"
+  },
+  "archive-2425-E1-2024-09-21-Bristol-City": {
+    "odds": {
+      "1X": 1.19,
+      "X2": 2.04,
+      "12": 1.29
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/bristol-city-oxford-united-championship-england-837219",
+    "publishedAt": "2024-09-21T12:01"
+  },
+  "archive-2425-E1-2024-09-21-Burnley": {
+    "odds": {
+      "1X": 1.1,
+      "X2": 2.68,
+      "12": 1.21
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/burnley-portsmouth-championship-england-837220",
+    "publishedAt": "2024-09-21T12:01"
+  },
+  "archive-2425-E1-2024-09-21-Cardiff": {
+    "odds": {
+      "1X": 2.09,
+      "X2": 1.19,
+      "12": 1.28
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/cardiff-leeds-championship-england-837221",
+    "publishedAt": "2024-09-21T12:01"
+  },
+  "archive-2425-E1-2024-09-21-Coventry": {
+    "odds": {
+      "1X": 1.23,
+      "X2": 2.08,
+      "12": 1.23
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/coventry-swansea-championship-england-837222",
+    "publishedAt": "2024-09-21T12:01"
+  },
+  "archive-2425-E1-2024-09-21-Luton": {
+    "odds": {
+      "1X": 1.26,
+      "X2": 1.87,
+      "12": 1.3
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/luton-sheffield-wednesday-championship-england-837223",
+    "publishedAt": "2024-09-21T12:01"
+  },
+  "archive-2425-E1-2024-09-21-Sheffield-United": {
+    "odds": {
+      "1X": 1.15,
+      "X2": 2.36,
+      "12": 1.24
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/sheffield-united-derby-county-championship-england-837224",
+    "publishedAt": "2024-09-21T12:01"
+  },
+  "archive-2425-E1-2024-09-21-West-Brom": {
+    "odds": {
+      "1X": 1.07,
+      "X2": 3.14,
+      "12": 1.18
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/west-bromwich-plymouth-championship-england-837225",
+    "publishedAt": "2024-09-21T12:01"
+  },
+  "archive-2425-E1-2024-09-28-Blackburn": {
+    "odds": {
+      "1X": 1.31,
+      "X2": 1.75,
+      "12": 1.3
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/blackburn-queens-park-rangers-championship-england-838698",
+    "publishedAt": "2024-09-28T08:03"
+  },
+  "archive-2425-E1-2024-09-28-Derby": {
+    "odds": {
+      "1X": 1.53,
+      "X2": 1.45,
+      "12": 1.32
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/derby-county-norwich-championship-england-838699",
+    "publishedAt": "2024-09-28T08:03"
+  },
+  "archive-2425-E1-2024-09-28-Sheffield-Weds": {
+    "odds": {
+      "1X": 1.56,
+      "X2": 1.41,
+      "12": 1.33
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/sheffield-wednesday-west-bromwich-championship-england-838700",
+    "publishedAt": "2024-09-28T08:03"
+  },
+  "archive-2425-E1-2024-09-28-Hull": {
+    "odds": {
+      "1X": 1.24,
+      "X2": 1.92,
+      "12": 1.29
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/hull-city-cardiff-championship-england-838701",
+    "publishedAt": "2024-09-28T12:01"
+  },
+  "archive-2425-E1-2024-09-28-Leeds": {
+    "odds": {
+      "1X": 1.16,
+      "X2": 2.33,
+      "12": 1.22
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/leeds-coventry-championship-england-838702",
+    "publishedAt": "2024-09-28T12:01"
+  },
+  "archive-2425-E1-2024-09-28-Middlesbrough": {
+    "odds": {
+      "1X": 1.16,
+      "X2": 2.31,
+      "12": 1.23
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/middlesbrough-stoke-championship-england-838703",
+    "publishedAt": "2024-09-28T12:01"
+  },
+  "archive-2425-E1-2024-09-28-Millwall": {
+    "odds": {
+      "1X": 1.26,
+      "X2": 1.8,
+      "12": 1.33
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/millwall-preston-championship-england-838704",
+    "publishedAt": "2024-09-28T12:01"
+  },
+  "archive-2425-E1-2024-09-28-Oxford": {
+    "odds": {
+      "1X": 1.81,
+      "X2": 1.29,
+      "12": 1.29
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/oxford-united-burnley-championship-england-838705",
+    "publishedAt": "2024-09-28T12:01"
+  },
+  "archive-2425-E1-2024-09-28-Portsmouth": {
+    "odds": {
+      "1X": 1.9,
+      "X2": 1.26,
+      "12": 1.28
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/portsmouth-sheffield-united-championship-england-838706",
+    "publishedAt": "2024-09-28T12:01"
+  },
+  "archive-2425-E1-2024-09-28-Watford": {
+    "odds": {
+      "1X": 1.6,
+      "X2": 1.4,
+      "12": 1.31
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/watford-sunderland-championship-england-838707",
+    "publishedAt": "2024-09-28T12:01"
+  },
+  "archive-2425-E1-2024-10-05-Burnley": {
+    "odds": {
+      "1X": 1.2,
+      "X2": 2.02,
+      "12": 1.29
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/burnley-preston-championship-england-840084",
+    "publishedAt": "2024-10-05T08:03"
+  },
+  "archive-2425-E1-2024-10-05-Norwich": {
+    "odds": {
+      "1X": 1.31,
+      "X2": 1.81,
+      "12": 1.27
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/norwich-hull-city-championship-england-840085",
+    "publishedAt": "2024-10-05T08:03"
+  },
+  "archive-2425-E1-2024-10-05-Portsmouth": {
+    "odds": {
+      "1X": 1.43,
+      "X2": 1.56,
+      "12": 1.31
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/portsmouth-oxford-united-championship-england-840086",
+    "publishedAt": "2024-10-05T08:03"
+  },
+  "archive-2425-E1-2024-10-05-Coventry": {
+    "odds": {
+      "1X": 1.23,
+      "X2": 1.98,
+      "12": 1.27
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/coventry-sheffield-wednesday-championship-england-840087",
+    "publishedAt": "2024-10-05T12:01"
+  },
+  "archive-2425-E1-2024-10-05-Derby": {
+    "odds": {
+      "1X": 1.35,
+      "X2": 1.66,
+      "12": 1.32
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/derby-county-queens-park-rangers-championship-england-840088",
+    "publishedAt": "2024-10-05T12:01"
+  },
+  "archive-2425-E1-2024-10-05-Plymouth": {
+    "odds": {
+      "1X": 1.71,
+      "X2": 1.36,
+      "12": 1.28
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/plymouth-blackburn-championship-england-840089",
+    "publishedAt": "2024-10-05T12:01"
+  },
+  "archive-2425-E1-2024-10-05-Sheffield-United": {
+    "odds": {
+      "1X": 1.23,
+      "X2": 1.97,
+      "12": 1.28
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/sheffield-united-luton-championship-england-840090",
+    "publishedAt": "2024-10-05T12:01"
+  },
+  "archive-2425-E1-2024-10-05-Swansea": {
+    "odds": {
+      "1X": 1.36,
+      "X2": 1.67,
+      "12": 1.3
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/swansea-stoke-championship-england-840091",
+    "publishedAt": "2024-10-05T12:01"
+  },
+  "archive-2425-E1-2024-10-05-Watford": {
+    "odds": {
+      "1X": 1.86,
+      "X2": 1.29,
+      "12": 1.27
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/watford-middlesbrough-championship-england-840092",
+    "publishedAt": "2024-10-05T12:01"
+  },
+  "archive-2425-E1-2024-10-05-West-Brom": {
+    "odds": {
+      "1X": 1.23,
+      "X2": 1.89,
+      "12": 1.32
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/west-bromwich-millwall-championship-england-840093",
+    "publishedAt": "2024-10-05T12:01"
+  },
+  "archive-2425-E2-2024-09-14-Mansfield": {
+    "odds": {
+      "1X": 1.23,
+      "X2": 2.02,
+      "12": 1.26
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/mansfield-cambridge-united-league-one-england-835860",
+    "publishedAt": "2024-09-14T08:00"
+  },
+  "archive-2425-E2-2024-09-14-Northampton": {
+    "odds": {
+      "1X": 1.63,
+      "X2": 1.37,
+      "12": 1.32
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/northampton-wycombe-league-one-england-835861",
+    "publishedAt": "2024-09-14T08:00"
+  },
+  "archive-2425-E2-2024-09-14-Blackpool": {
+    "odds": {
+      "1X": 1.18,
+      "X2": 2.22,
+      "12": 1.24
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/blackpool-exeter-league-one-england-835862",
+    "publishedAt": "2024-09-14T12:05"
+  },
+  "archive-2425-E2-2024-09-14-Bolton": {
+    "odds": {
+      "1X": 1.36,
+      "X2": 1.67,
+      "12": 1.3
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/bolton-huddersfield-league-one-england-835863",
+    "publishedAt": "2024-09-14T12:05"
+  },
+  "archive-2425-E2-2024-09-14-Bristol-Rvs": {
+    "odds": {
+      "1X": 1.32,
+      "X2": 1.71,
+      "12": 1.32
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/bristol-rovers-wigan-league-one-england-835864",
+    "publishedAt": "2024-09-14T12:05"
+  },
+  "archive-2425-E2-2024-09-14-Crawley-Town": {
+    "odds": {
+      "1X": 2.09,
+      "X2": 1.21,
+      "12": 1.25
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/crawley-stockport-league-one-england-835865",
+    "publishedAt": "2024-09-14T12:05"
+  },
+  "archive-2425-E2-2024-09-14-Peterboro": {
+    "odds": {
+      "1X": 1.34,
+      "X2": 1.72,
+      "12": 1.29
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/peterborough-lincoln-league-one-england-835866",
+    "publishedAt": "2024-09-14T12:05"
+  },
+  "archive-2425-E2-2024-09-14-Reading": {
+    "odds": {
+      "1X": 1.23,
+      "X2": 1.99,
+      "12": 1.27
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/reading-leyton-orient-league-one-england-835867",
+    "publishedAt": "2024-09-14T12:05"
+  },
+  "archive-2425-E2-2024-09-14-Rotherham": {
+    "odds": {
+      "1X": 1.15,
+      "X2": 2.36,
+      "12": 1.23
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/rotherham-burton-albion-league-one-england-835868",
+    "publishedAt": "2024-09-14T12:05"
+  },
+  "archive-2425-E2-2024-09-14-Shrewsbury": {
+    "odds": {
+      "1X": 1.81,
+      "X2": 1.28,
+      "12": 1.31
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/shrewsbury-charlton-league-one-england-835869",
+    "publishedAt": "2024-09-14T12:05"
+  },
+  "archive-2425-E2-2024-09-14-Stevenage": {
+    "odds": {
+      "1X": 1.5,
+      "X2": 1.49,
+      "12": 1.31
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/stevenage-barnsley-league-one-england-835870",
+    "publishedAt": "2024-09-14T12:05"
+  },
+  "archive-2425-E2-2024-09-21-Exeter": {
+    "odds": {
+      "1X": 1.46,
+      "X2": 1.5,
+      "12": 1.33
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/exeter-stevenage-league-one-england-837226",
+    "publishedAt": "2024-09-21T08:02"
+  },
+  "archive-2425-E2-2024-09-21-Lincoln": {
+    "odds": {
+      "1X": 1.24,
+      "X2": 1.85,
+      "12": 1.32
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/lincoln-wigan-league-one-england-837227",
+    "publishedAt": "2024-09-21T08:02"
+  },
+  "archive-2425-E2-2024-09-21-Bolton": {
+    "odds": {
+      "1X": 1.22,
+      "X2": 2.02,
+      "12": 1.26
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/bolton-reading-league-one-england-837228",
+    "publishedAt": "2024-09-21T12:01"
+  },
+  "archive-2425-E2-2024-09-21-Burton": {
+    "odds": {
+      "1X": 1.86,
+      "X2": 1.29,
+      "12": 1.27
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/burton-albion-barnsley-league-one-england-837229",
+    "publishedAt": "2024-09-21T12:01"
+  },
+  "archive-2425-E2-2024-09-21-Charlton": {
+    "odds": {
+      "1X": 1.37,
+      "X2": 1.63,
+      "12": 1.32
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/charlton-blackpool-league-one-england-837230",
+    "publishedAt": "2024-09-21T12:01"
+  },
+  "archive-2425-E2-2024-09-21-Huddersfield": {
+    "odds": {
+      "1X": 1.07,
+      "X2": 2.99,
+      "12": 1.19
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/huddersfield-northampton-league-one-england-837231",
+    "publishedAt": "2024-09-21T12:01"
+  },
+  "archive-2425-E2-2024-09-21-Mansfield": {
+    "odds": {
+      "1X": 1.2,
+      "X2": 2.04,
+      "12": 1.28
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/mansfield-shrewsbury-league-one-england-837232",
+    "publishedAt": "2024-09-21T12:01"
+  },
+  "archive-2425-E2-2024-09-21-Peterboro": {
+    "odds": {
+      "1X": 1.17,
+      "X2": 2.27,
+      "12": 1.23
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/peterborough-bristol-rovers-league-one-england-837233",
+    "publishedAt": "2024-09-21T12:01"
+  },
+  "archive-2425-E2-2024-09-21-Rotherham": {
+    "odds": {
+      "1X": 1.75,
+      "X2": 1.31,
+      "12": 1.31
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/rotherham-birmingham-league-one-england-837234",
+    "publishedAt": "2024-09-21T12:01"
+  },
+  "archive-2425-E2-2024-09-21-Stockport": {
+    "odds": {
+      "1X": 1.16,
+      "X2": 2.2,
+      "12": 1.27
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/stockport-leyton-orient-league-one-england-837235",
+    "publishedAt": "2024-09-21T12:01"
+  },
+  "archive-2425-E2-2024-09-21-Wrexham": {
+    "odds": {
+      "1X": 1.1,
+      "X2": 2.79,
+      "12": 1.19
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/wrexham-crawley-league-one-england-837236",
+    "publishedAt": "2024-09-21T12:01"
+  },
+  "archive-2425-E2-2024-09-21-Wycombe": {
+    "odds": {
+      "1X": 1.17,
+      "X2": 2.21,
+      "12": 1.26
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/wycombe-cambridge-united-league-one-england-837237",
+    "publishedAt": "2024-09-21T12:01"
+  },
+  "archive-2425-E2-2024-09-28-Crawley-Town": {
+    "odds": {
+      "1X": 2.09,
+      "X2": 1.21,
+      "12": 1.25
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/crawley-bolton-league-one-england-838708",
+    "publishedAt": "2024-09-28T08:03"
+  },
+  "archive-2425-E2-2024-09-28-Reading": {
+    "odds": {
+      "1X": 1.66,
+      "X2": 1.38,
+      "12": 1.29
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/reading-huddersfield-league-one-england-838709",
+    "publishedAt": "2024-09-28T08:03"
+  },
+  "archive-2425-E2-2024-09-28-Birmingham": {
+    "odds": {
+      "1X": 1.15,
+      "X2": 2.49,
+      "12": 1.2
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/birmingham-peterborough-league-one-england-838710",
+    "publishedAt": "2024-09-28T12:01"
+  },
+  "archive-2425-E2-2024-09-28-Blackpool": {
+    "odds": {
+      "1X": 1.12,
+      "X2": 2.64,
+      "12": 1.2
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/blackpool-burton-albion-league-one-england-838711",
+    "publishedAt": "2024-09-28T12:01"
+  },
+  "archive-2425-E2-2024-09-28-Bristol-Rvs": {
+    "odds": {
+      "1X": 1.6,
+      "X2": 1.4,
+      "12": 1.31
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/bristol-rovers-wycombe-league-one-england-838712",
+    "publishedAt": "2024-09-28T12:01"
+  },
+  "archive-2425-E2-2024-09-28-Cambridge": {
+    "odds": {
+      "1X": 1.65,
+      "X2": 1.36,
+      "12": 1.32
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/cambridge-united-lincoln-league-one-england-838713",
+    "publishedAt": "2024-09-28T12:01"
+  },
+  "archive-2425-E2-2024-09-28-Leyton-Orient": {
+    "odds": {
+      "1X": 1.56,
+      "X2": 1.46,
+      "12": 1.29
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/leyton-orient-wrexham-league-one-england-838714",
+    "publishedAt": "2024-09-28T12:01"
+  },
+  "archive-2425-E2-2024-09-28-Northampton": {
+    "odds": {
+      "1X": 1.58,
+      "X2": 1.43,
+      "12": 1.29
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/northampton-mansfield-league-one-england-838715",
+    "publishedAt": "2024-09-28T12:01"
+  },
+  "archive-2425-E2-2024-09-28-Shrewsbury": {
+    "odds": {
+      "1X": 1.75,
+      "X2": 1.3,
+      "12": 1.31
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/shrewsbury-rotherham-league-one-england-838716",
+    "publishedAt": "2024-09-28T12:01"
+  },
+  "archive-2425-E2-2024-09-28-Stevenage": {
+    "odds": {
+      "1X": 1.44,
+      "X2": 1.51,
+      "12": 1.34
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/stevenage-charlton-league-one-england-838717",
+    "publishedAt": "2024-09-28T12:01"
+  },
+  "archive-2425-E2-2024-09-28-Wigan": {
+    "odds": {
+      "1X": 1.34,
+      "X2": 1.65,
+      "12": 1.33
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/wigan-exeter-league-one-england-838718",
+    "publishedAt": "2024-09-28T12:01"
+  },
+  "archive-2425-E2-2024-09-28-Barnsley": {
+    "odds": {
+      "1X": 1.38,
+      "X2": 1.67,
+      "12": 1.29
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/barnsley-stockport-league-one-england-838719",
+    "publishedAt": "2024-09-28T16:00"
+  },
+  "archive-2425-E2-2024-10-05-Huddersfield": {
+    "odds": {
+      "1X": 1.29,
+      "X2": 1.82,
+      "12": 1.28
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/huddersfield-barnsley-league-one-england-840094",
+    "publishedAt": "2024-10-05T08:03"
+  },
+  "archive-2425-E2-2024-10-05-Peterboro": {
+    "odds": {
+      "1X": 1.35,
+      "X2": 1.68,
+      "12": 1.3
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/peterborough-stevenage-league-one-england-840095",
+    "publishedAt": "2024-10-05T08:03"
+  },
+  "archive-2425-E2-2024-10-05-Bolton": {
+    "odds": {
+      "1X": 1.08,
+      "X2": 3.04,
+      "12": 1.18
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/bolton-shrewsbury-league-one-england-840096",
+    "publishedAt": "2024-10-05T12:01"
+  },
+  "archive-2425-E2-2024-10-05-Burton": {
+    "odds": {
+      "1X": 1.42,
+      "X2": 1.59,
+      "12": 1.3
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/burton-albion-bristol-rovers-league-one-england-840097",
+    "publishedAt": "2024-10-05T12:01"
+  },
+  "archive-2425-E2-2024-10-05-Charlton": {
+    "odds": {
+      "1X": 2.02,
+      "X2": 1.22,
+      "12": 1.27
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/charlton-birmingham-league-one-england-840098",
+    "publishedAt": "2024-10-05T12:01"
+  },
+  "archive-2425-E2-2024-10-05-Exeter": {
+    "odds": {
+      "1X": 1.17,
+      "X2": 2.22,
+      "12": 1.26
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/exeter-cambridge-united-league-one-england-840099",
+    "publishedAt": "2024-10-05T12:01"
+  },
+  "archive-2425-E2-2024-10-05-Lincoln": {
+    "odds": {
+      "1X": 1.34,
+      "X2": 1.64,
+      "12": 1.34
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/lincoln-leyton-orient-league-one-england-840100",
+    "publishedAt": "2024-10-05T12:01"
+  },
+  "archive-2425-E2-2024-10-05-Mansfield": {
+    "odds": {
+      "1X": 1.61,
+      "X2": 1.43,
+      "12": 1.28
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/mansfield-blackpool-league-one-england-840101",
+    "publishedAt": "2024-10-05T12:01"
+  },
+  "archive-2425-E2-2024-10-05-Rotherham": {
+    "odds": {
+      "1X": 1.35,
+      "X2": 1.69,
+      "12": 1.3
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/rotherham-reading-league-one-england-840102",
+    "publishedAt": "2024-10-05T12:01"
+  },
+  "archive-2425-E2-2024-10-05-Stockport": {
+    "odds": {
+      "1X": 1.27,
+      "X2": 1.84,
+      "12": 1.3
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/stockport-wigan-league-one-england-840103",
+    "publishedAt": "2024-10-05T12:01"
+  },
+  "archive-2425-E2-2024-10-05-Wrexham": {
+    "odds": {
+      "1X": 1.12,
+      "X2": 2.55,
+      "12": 1.22
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/wrexham-northampton-league-one-england-840104",
+    "publishedAt": "2024-10-05T12:01"
+  },
+  "archive-2425-E2-2024-10-05-Wycombe": {
+    "odds": {
+      "1X": 1.14,
+      "X2": 2.49,
+      "12": 1.21
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/wycombe-crawley-league-one-england-840105",
+    "publishedAt": "2024-10-05T12:01"
+  },
+  "archive-2425-E3-2024-09-14-AFC-Wimbledon": {
+    "odds": {
+      "1X": 1.38,
+      "X2": 1.58,
+      "12": 1.3
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/wimbledon-milton-keynes-dons-league-two-england-835871",
+    "publishedAt": "2024-09-14T08:00"
+  },
+  "archive-2425-E3-2024-09-14-Swindon": {
+    "odds": {
+      "1X": 1.17,
+      "X2": 2.2,
+      "12": 1.22
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/swindon-newport-county-league-two-england-835872",
+    "publishedAt": "2024-09-14T08:00"
+  },
+  "archive-2425-E3-2024-09-14-Accrington": {
+    "odds": {
+      "1X": 1.39,
+      "X2": 1.58,
+      "12": 1.29
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/accrington-crewe-league-two-england-835873",
+    "publishedAt": "2024-09-14T12:05"
+  },
+  "archive-2425-E3-2024-09-14-Bromley": {
+    "odds": {
+      "1X": 1.58,
+      "X2": 1.41,
+      "12": 1.27
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/bromley-notts-county-league-two-england-835874",
+    "publishedAt": "2024-09-14T12:05"
+  },
+  "archive-2425-E3-2024-09-14-Carlisle": {
+    "odds": {
+      "1X": 1.42,
+      "X2": 1.53,
+      "12": 1.3
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/carlisle-fleetwood-league-two-england-835875",
+    "publishedAt": "2024-09-14T12:05"
+  },
+  "archive-2425-E3-2024-09-14-Gillingham": {
+    "odds": {
+      "1X": 1.26,
+      "X2": 1.78,
+      "12": 1.29
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/gillingham-tranmere-rovers-league-two-england-835876",
+    "publishedAt": "2024-09-14T12:05"
+  },
+  "archive-2425-E3-2024-09-14-Grimsby": {
+    "odds": {
+      "1X": 1.36,
+      "X2": 1.59,
+      "12": 1.3
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/grimsby-barrow-league-two-england-835877",
+    "publishedAt": "2024-09-14T12:05"
+  },
+  "archive-2425-E3-2024-09-14-Morecambe": {
+    "odds": {
+      "1X": 1.59,
+      "X2": 1.35,
+      "12": 1.32
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/morecambe-colchester-league-two-england-835878",
+    "publishedAt": "2024-09-14T12:05"
+  },
+  "archive-2425-E3-2024-09-14-Port-Vale": {
+    "odds": {
+      "1X": 1.51,
+      "X2": 1.45,
+      "12": 1.29
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/port-vale-chesterfield-league-two-england-835879",
+    "publishedAt": "2024-09-14T12:05"
+  },
+  "archive-2425-E3-2024-09-14-Salford": {
+    "odds": {
+      "1X": 1.24,
+      "X2": 1.88,
+      "12": 1.27
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/salford-city-cheltenham-league-two-england-835880",
+    "publishedAt": "2024-09-14T12:05"
+  },
+  "archive-2425-E3-2024-09-14-Walsall": {
+    "odds": {
+      "1X": 1.42,
+      "X2": 1.53,
+      "12": 1.3
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/walsall-bradford-league-two-england-835881",
+    "publishedAt": "2024-09-14T12:05"
+  },
+  "archive-2425-E3-2024-09-21-Accrington": {
+    "odds": {
+      "1X": 1.74,
+      "X2": 1.29,
+      "12": 1.28
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/accrington-port-vale-league-two-england-837238",
+    "publishedAt": "2024-09-21T08:02"
+  },
+  "archive-2425-E3-2024-09-21-Chesterfield": {
+    "odds": {
+      "1X": 1.12,
+      "X2": 2.49,
+      "12": 1.19
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/chesterfield-cheltenham-league-two-england-837239",
+    "publishedAt": "2024-09-21T08:02"
+  },
+  "archive-2425-E3-2024-09-21-Barrow": {
+    "odds": {
+      "1X": 1.1,
+      "X2": 2.61,
+      "12": 1.19
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/barrow-newport-county-league-two-england-837240",
+    "publishedAt": "2024-09-21T12:01"
+  },
+  "archive-2425-E3-2024-09-21-Bradford": {
+    "odds": {
+      "1X": 1.4,
+      "X2": 1.53,
+      "12": 1.3
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/bradford-wimbledon-league-two-england-837241",
+    "publishedAt": "2024-09-21T12:01"
+  },
+  "archive-2425-E3-2024-09-21-Colchester": {
+    "odds": {
+      "1X": 1.29,
+      "X2": 1.73,
+      "12": 1.29
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/colchester-tranmere-rovers-league-two-england-837242",
+    "publishedAt": "2024-09-21T12:01"
+  },
+  "archive-2425-E3-2024-09-21-Crewe": {
+    "odds": {
+      "1X": 1.23,
+      "X2": 1.86,
+      "12": 1.28
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/crewe-harrogate-town-league-two-england-837243",
+    "publishedAt": "2024-09-21T12:01"
+  },
+  "archive-2425-E3-2024-09-21-Grimsby": {
+    "odds": {
+      "1X": 1.32,
+      "X2": 1.71,
+      "12": 1.27
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/grimsby-bromley-league-two-england-837244",
+    "publishedAt": "2024-09-21T12:01"
+  },
+  "archive-2425-E3-2024-09-21-Milton-Keynes-Dons": {
+    "odds": {
+      "1X": 1.41,
+      "X2": 1.57,
+      "12": 1.28
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/milton-keynes-dons-doncaster-league-two-england-837245",
+    "publishedAt": "2024-09-21T12:01"
+  },
+  "archive-2425-E3-2024-09-21-Notts-County": {
+    "odds": {
+      "1X": 1.26,
+      "X2": 1.86,
+      "12": 1.26
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/notts-county-gillingham-league-two-england-837246",
+    "publishedAt": "2024-09-21T12:01"
+  },
+  "archive-2425-E3-2024-09-21-Salford": {
+    "odds": {
+      "1X": 1.56,
+      "X2": 1.39,
+      "12": 1.3
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/salford-city-walsall-league-two-england-837247",
+    "publishedAt": "2024-09-21T12:01"
+  },
+  "archive-2425-E3-2024-09-21-Swindon": {
+    "odds": {
+      "1X": 1.26,
+      "X2": 1.84,
+      "12": 1.26
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/swindon-carlisle-league-two-england-837248",
+    "publishedAt": "2024-09-21T12:01"
+  },
+  "archive-2425-E3-2024-09-28-Harrogate": {
+    "odds": {
+      "1X": 1.82,
+      "X2": 1.26,
+      "12": 1.27
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/harrogate-town-bradford-league-two-england-838720",
+    "publishedAt": "2024-09-28T08:03"
+  },
+  "archive-2425-E3-2024-09-28-Walsall": {
+    "odds": {
+      "1X": 1.25,
+      "X2": 1.82,
+      "12": 1.28
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/walsall-colchester-league-two-england-838721",
+    "publishedAt": "2024-09-28T08:03"
+  },
+  "archive-2425-E3-2024-09-28-Bromley": {
+    "odds": {
+      "1X": 1.69,
+      "X2": 1.33,
+      "12": 1.27
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/bromley-milton-keynes-dons-league-two-england-838723",
+    "publishedAt": "2024-09-28T12:01"
+  },
+  "archive-2425-E3-2024-09-28-Carlisle": {
+    "odds": {
+      "1X": 1.29,
+      "X2": 1.74,
+      "12": 1.28
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/carlisle-grimsby-league-two-england-838724",
+    "publishedAt": "2024-09-28T12:01"
+  },
+  "archive-2425-E3-2024-09-28-Cheltenham": {
+    "odds": {
+      "1X": 1.58,
+      "X2": 1.39,
+      "12": 1.28
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/cheltenham-fleetwood-league-two-england-838725",
+    "publishedAt": "2024-09-28T12:01"
+  },
+  "archive-2425-E3-2024-09-28-Doncaster": {
+    "odds": {
+      "1X": 1.33,
+      "X2": 1.68,
+      "12": 1.28
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/doncaster-chesterfield-league-two-england-838726",
+    "publishedAt": "2024-09-28T12:01"
+  },
+  "archive-2425-E3-2024-09-28-Gillingham": {
+    "odds": {
+      "1X": 1.36,
+      "X2": 1.56,
+      "12": 1.32
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/gillingham-barrow-league-two-england-838727",
+    "publishedAt": "2024-09-28T12:01"
+  },
+  "archive-2425-E3-2024-09-28-Morecambe": {
+    "odds": {
+      "1X": 2.03,
+      "X2": 1.22,
+      "12": 1.23
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/morecambe-notts-county-league-two-england-838728",
+    "publishedAt": "2024-09-28T12:01"
+  },
+  "archive-2425-E3-2024-09-28-Newport-County": {
+    "odds": {
+      "1X": 1.76,
+      "X2": 1.28,
+      "12": 1.28
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/newport-county-crewe-league-two-england-838729",
+    "publishedAt": "2024-09-28T12:01"
+  },
+  "archive-2425-E3-2024-09-28-Port-Vale": {
+    "odds": {
+      "1X": 1.25,
+      "X2": 1.83,
+      "12": 1.27
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/port-vale-swindon-league-two-england-838730",
+    "publishedAt": "2024-09-28T12:01"
+  },
+  "archive-2425-E3-2024-10-05-Fleetwood-Town": {
+    "odds": {
+      "1X": 1.2,
+      "X2": 2.03,
+      "12": 1.24
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/fleetwood-bromley-league-two-england-840106",
+    "publishedAt": "2024-10-05T08:03"
+  },
+  "archive-2425-E3-2024-10-05-Grimsby": {
+    "odds": {
+      "1X": 1.59,
+      "X2": 1.38,
+      "12": 1.29
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/grimsby-doncaster-league-two-england-840107",
+    "publishedAt": "2024-10-05T08:03"
+  },
+  "archive-2425-E3-2024-10-05-Accrington": {
+    "odds": {
+      "1X": 1.32,
+      "X2": 1.7,
+      "12": 1.27
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/accrington-morecambe-league-two-england-840108",
+    "publishedAt": "2024-10-05T12:01"
+  },
+  "archive-2425-E3-2024-10-05-Barrow": {
+    "odds": {
+      "1X": 1.15,
+      "X2": 2.16,
+      "12": 1.25
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/barrow-cheltenham-league-two-england-840109",
+    "publishedAt": "2024-10-05T12:01"
+  },
+  "archive-2425-E3-2024-10-05-Chesterfield": {
+    "odds": {
+      "1X": 1.33,
+      "X2": 1.65,
+      "12": 1.29
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/chesterfield-walsall-league-two-england-840110",
+    "publishedAt": "2024-10-05T12:01"
+  },
+  "archive-2425-E3-2024-10-05-Colchester": {
+    "odds": {
+      "1X": 1.26,
+      "X2": 1.83,
+      "12": 1.27
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/colchester-carlisle-league-two-england-840111",
+    "publishedAt": "2024-10-05T12:01"
+  },
+  "archive-2425-E3-2024-10-05-Crewe": {
+    "odds": {
+      "1X": 1.46,
+      "X2": 1.44,
+      "12": 1.33
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/crewe-gillingham-league-two-england-840112",
+    "publishedAt": "2024-10-05T12:01"
+  },
+  "archive-2425-E3-2024-10-05-Milton-Keynes-Dons": {
+    "odds": {
+      "1X": 1.13,
+      "X2": 2.32,
+      "12": 1.22
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/milton-keynes-dons-tranmere-rovers-league-two-england-840113",
+    "publishedAt": "2024-10-05T12:01"
+  },
+  "archive-2425-E3-2024-10-05-Notts-County": {
+    "odds": {
+      "1X": 1.44,
+      "X2": 1.53,
+      "12": 1.28
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/notts-county-port-vale-league-two-england-840114",
+    "publishedAt": "2024-10-05T12:01"
+  },
+  "archive-2425-E3-2024-10-05-Salford": {
+    "odds": {
+      "1X": 1.67,
+      "X2": 1.31,
+      "12": 1.3
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/salford-city-wimbledon-league-two-england-840115",
+    "publishedAt": "2024-10-05T12:01"
+  },
+  "archive-2425-E3-2024-10-05-Swindon": {
+    "odds": {
+      "1X": 1.18,
+      "X2": 2.1,
+      "12": 1.24
+    },
+    "bookmaker": "1xbet",
+    "source": "https://tipsterarea.com/match/swindon-harrogate-town-league-two-england-840116",
+    "publishedAt": "2024-10-05T12:01"
+  }
+}
